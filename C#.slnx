@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Arreglos/Arreglos.csproj" />
+  <Project Path="Ejercicio1/Ejercicio1.csproj" />
+  <Project Path="Ejercicio2/Ejercicio2.csproj" Id="241dafce-425b-409d-817d-7a76c279c6f3" />
+  <Project Path="Funciones/Funciones.csproj" />
+  <Project Path="SentenciaIfElseif/SentenciaIfElseif.csproj" />
+  <Project Path="SwitchCase/SwitchCase.csproj" />
+  <Project Path="TipoDeDato/TipoDeDato.csproj" />
+  <Project Path="Variables/Variables.csproj" />
+</Solution>
